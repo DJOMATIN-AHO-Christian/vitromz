@@ -1,0 +1,1149 @@
+﻿<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Ets Vitro MZ - Miroiterie, Vitrerie, Matériaux au Togo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "secondary": "#bb0013",
+          "surface-container-highest": "#d8e3fb",
+          "outline": "#757684",
+          "surface-container-high": "#dee8ff",
+          "on-tertiary": "#ffffff",
+          "on-error-container": "#93000a",
+          "on-surface-variant": "#444653",
+          "on-secondary-fixed": "#410002",
+          "on-secondary-fixed-variant": "#93000d",
+          "secondary-fixed": "#ffdad6",
+          "on-primary-container": "#8094ff",
+          "surface-container-low": "#f0f3ff",
+          "surface-container": "#e7eeff",
+          "inverse-primary": "#bac3ff",
+          "surface-container-lowest": "#ffffff",
+          "surface-tint": "#3e54c1",
+          "tertiary-fixed-dim": "#c4c7c9",
+          "on-secondary-container": "#fffbff",
+          "on-tertiary-fixed": "#191c1e",
+          "on-surface": "#111c2d",
+          "surface": "#f9f9ff",
+          "inverse-surface": "#263143",
+          "primary-fixed-dim": "#bac3ff",
+          "surface-dim": "#cfdaf2",
+          "on-primary": "#ffffff",
+          "surface-variant": "#d8e3fb",
+          "outline-variant": "#c5c5d5",
+          "inverse-on-surface": "#ecf1ff",
+          "tertiary": "#1c1f21",
+          "tertiary-container": "#313436",
+          "on-secondary": "#ffffff",
+          "on-primary-fixed": "#001159",
+          "on-error": "#ffffff",
+          "primary-container": "#002395",
+          "on-tertiary-fixed-variant": "#444749",
+          "surface-bright": "#f9f9ff",
+          "error-container": "#ffdad6",
+          "on-background": "#111c2d",
+          "on-tertiary-container": "#999c9e",
+          "tertiary-fixed": "#e0e3e5",
+          "background": "#f9f9ff",
+          "primary": "#001360",
+          "error": "#ba1a1a",
+          "primary-fixed": "#dee1ff",
+          "secondary-container": "#e90c1e",
+          "secondary-fixed-dim": "#ffb4ab",
+          "on-primary-fixed-variant": "#223aa8"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "margin-desktop": "64px",
+          "gutter": "24px",
+          "container-max": "1280px",
+          "base": "8px",
+          "margin-mobile": "20px",
+          "section-gap": "96px"
+        },
+        "fontFamily": {
+          "headline-lg-mobile": ["Montserrat", "sans-serif"],
+          "body-md": ["Inter", "sans-serif"],
+          "headline-lg": ["Montserrat", "sans-serif"],
+          "headline-display": ["Montserrat", "sans-serif"],
+          "label-bold": ["Inter", "sans-serif"],
+          "headline-md": ["Montserrat", "sans-serif"],
+          "body-lg": ["Inter", "sans-serif"],
+          "caption": ["Inter", "sans-serif"]
+        },
+        "fontSize": {
+          "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
+          "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+          "headline-lg": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+          "headline-display": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+          "label-bold": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+          "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+          "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+          "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "400" }]
+        }
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+</style>
+<style>
+  @keyframes floatCarreauA {
+    0%, 100% { transform: translate(0px, 0px) rotate(0deg); opacity: 0.45; }
+    50% { transform: translate(16px, -22px) rotate(4deg); opacity: 0.85; }
+  }
+  @keyframes floatCarreauB {
+    0%, 100% { transform: translate(0px, 0px) rotate(0deg); opacity: 0.35; }
+    50% { transform: translate(-18px, 16px) rotate(-5deg); opacity: 0.75; }
+  }
+  @keyframes floatCarreauC {
+    0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.4; }
+    50% { transform: translate(12px, 18px) scale(1.06); opacity: 0.8; }
+  }
+  @keyframes floatCarreauD {
+    0%, 100% { transform: translate(0px, 0px) rotate(0deg); opacity: 0.3; }
+    50% { transform: translate(-14px, -18px) rotate(3deg); opacity: 0.7; }
+  }
+  .carreau-float-a { animation: floatCarreauA 12s ease-in-out infinite; }
+  .carreau-float-b { animation: floatCarreauB 15s ease-in-out infinite; }
+  .carreau-float-c { animation: floatCarreauC 18s ease-in-out infinite; }
+  .carreau-float-d { animation: floatCarreauD 14s ease-in-out infinite; }
+</style><style id="hero-mosaic-animations">#hero-stepped-frieze { background-color: #f9f9ff; } .frieze-grid { position: absolute; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(16, 40px); grid-template-rows: repeat(8, 40px); gap: 0; } .frieze-tile { width: 40px; height: 40px; border-radius: 0; box-shadow: none; will-change: transform, background-color; } .ft-empty { background-color: transparent; } .ft-white { background-color: #ffffff; } .ft-blue { background-color: #002395; } .ft-blue-mid { background-color: #4d69c4; } .ft-blue-light { background-color: #cfd8f7; } .ft-blue-pale { background-color: #eef1fc; } .ft-red { background-color: #DC2626; } .ft-red-mid { background-color: #f87171; } .ft-red-light { background-color: #fecaca; } .ft-red-pale { background-color: #fef2f2; } @keyframes friezeShiftRight { 0%, 15% { transform: translateX(0); background-color: #cfd8f7; } 28%, 52% { transform: translateX(40px); background-color: #4d69c4; } 65%, 100% { transform: translateX(0); background-color: #cfd8f7; } } @keyframes friezeShiftLeft { 0%, 18% { transform: translateX(0); background-color: #fecaca; } 32%, 56% { transform: translateX(-40px); background-color: #f87171; } 70%, 100% { transform: translateX(0); background-color: #fecaca; } } @keyframes friezeShiftUp { 0%, 12% { transform: translateY(0); background-color: #eef1fc; } 26%, 50% { transform: translateY(-40px); background-color: #4d69c4; } 64%, 100% { transform: translateY(0); background-color: #eef1fc; } } @keyframes friezeShiftDown { 0%, 20% { transform: translateY(0); background-color: #fef2f2; } 34%, 58% { transform: translateY(40px); background-color: #DC2626; } 72%, 100% { transform: translateY(0); background-color: #fef2f2; } } .frieze-right { animation: friezeShiftRight 8.4s ease-in-out infinite; } .frieze-left { animation: friezeShiftLeft 9.2s ease-in-out infinite; } .frieze-up { animation: friezeShiftUp 8.8s ease-in-out infinite; } .frieze-down { animation: friezeShiftDown 9.6s ease-in-out infinite; } @media (prefers-reduced-motion: reduce) { .frieze-right, .frieze-left, .frieze-up, .frieze-down { animation: none !important; transform: none !important; } }</style><style id="kinetic-mosaic-elements">
+  @keyframes taquinEntranceUp {
+    0% { opacity: 0; transform: translateY(18px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes taquinEntranceRight {
+    0% { opacity: 0; transform: translateX(-18px); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+
+  /* Bento Grid Cards & Showcase Frame */
+  #tiktok-section > div,
+  #devis > div {
+    animation: taquinEntranceUp 0.65s cubic-bezier(0.45, 0, 0.55, 1) both;
+    transition: transform 0.32s cubic-bezier(0.45, 0, 0.55, 1),
+                box-shadow 0.32s cubic-bezier(0.45, 0, 0.55, 1),
+                border-color 0.32s cubic-bezier(0.45, 0, 0.55, 1);
+  }
+
+  #tiktok-section > div:hover,
+  #devis > div:hover {
+    transform: translateY(-4px);
+    border-color: rgba(0, 35, 149, 0.55);
+    box-shadow: 0 14px 28px -10px rgba(0, 35, 149, 0.16), 0 4px 10px -4px rgba(220, 38, 38, 0.08);
+  }
+
+  /* Interactive Feature Pills & Badges */
+  header .rounded-full {
+    transition: transform 0.28s cubic-bezier(0.45, 0, 0.55, 1),
+                border-color 0.28s cubic-bezier(0.45, 0, 0.55, 1),
+                box-shadow 0.28s cubic-bezier(0.45, 0, 0.55, 1),
+                background-color 0.28s cubic-bezier(0.45, 0, 0.55, 1);
+  }
+  header .rounded-full:hover {
+    transform: translateY(-2px);
+    border-color: #DC2626;
+    box-shadow: 0 6px 14px -6px rgba(220, 38, 38, 0.18);
+  }
+
+  /* Buttons & Action Links */
+  nav a[href="#devis"],
+  header a[href="#devis"],
+  header a[href="#activites"],
+  #devis a {
+    transition: transform 0.26s cubic-bezier(0.45, 0, 0.55, 1),
+                box-shadow 0.26s cubic-bezier(0.45, 0, 0.55, 1),
+                border-color 0.26s cubic-bezier(0.45, 0, 0.55, 1),
+                background-color 0.26s cubic-bezier(0.45, 0, 0.55, 1);
+  }
+  nav a[href="#devis"]:hover,
+  header a[href="#devis"]:hover,
+  header a[href="#activites"]:hover,
+  #devis a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -8px rgba(0, 35, 149, 0.28);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #tiktok-section > div,
+    #devis > div,
+    header .rounded-full,
+    nav a[href="#devis"],
+    header a[href="#devis"],
+    header a[href="#activites"],
+    #devis a {
+      animation: none !important;
+      transition: none !important;
+      transform: none !important;
+    }
+  }
+</style><style id="editorial-typography">
+  body, nav, button, a, input, select, textarea, .font-body-md, .font-body-lg, .font-label-bold, .font-caption {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+  }
+  h1, h2, h3, .font-headline-display, .font-headline-md, .font-headline-lg, .font-headline-lg-mobile {
+    font-family: 'Syne', sans-serif !important;
+  }
+</style><style id="tiktok-mosaic-animations">@keyframes mosaicFloatA { 0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 1; } 50% { transform: translate(6px, -4px) scale(1.04); opacity: 0.78; } } @keyframes mosaicFloatB { 0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 1; } 50% { transform: translate(-6px, 5px) scale(0.96); opacity: 0.82; } } @keyframes mosaicFloatC { 0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 1; } 50% { transform: translate(4px, 6px) scale(1.03); opacity: 0.75; } } @keyframes mosaicFloatD { 0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 1; } 50% { transform: translate(-5px, -5px) scale(0.97); opacity: 0.85; } } #tiktok-section > div[aria-hidden="true"] .grid > div:not(.bg-transparent) { will-change: transform, opacity; animation: mosaicFloatA 6.5s ease-in-out infinite; } #tiktok-section > div[aria-hidden="true"] .grid > div:not(.bg-transparent):nth-child(4n+2) { animation-name: mosaicFloatB; animation-duration: 7.4s; animation-delay: 0.6s; } #tiktok-section > div[aria-hidden="true"] .grid > div:not(.bg-transparent):nth-child(4n+3) { animation-name: mosaicFloatC; animation-duration: 8.2s; animation-delay: 1.3s; } #tiktok-section > div[aria-hidden="true"] .grid > div:not(.bg-transparent):nth-child(4n) { animation-name: mosaicFloatD; animation-duration: 7.8s; animation-delay: 2.1s; } #tiktok-section > div[aria-hidden="true"] .grid > div:not(.bg-transparent):nth-child(3n+1) { animation-delay: 0.9s; } @media (prefers-reduced-motion: reduce) { #tiktok-section > div[aria-hidden="true"] .grid > div:not(.bg-transparent) { animation: none !important; transform: none !important; opacity: 1 !important; } }</style><link href="unified.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-background font-body-md antialiased overflow-x-hidden selection:bg-primary/10 selection:text-primary">
+<!-- TopNavBar -->
+<nav class="mz-navbar sticky top-0 w-full z-50"><div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex items-stretch justify-between gap-4 md:gap-6"><div class="flex items-center gap-3 shrink-0 py-2"><a href="index.html"><img alt="Ets Vitro MZ Logo" class="w-auto object-contain h-16 md:h-20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM8nouFtYT4R9QPVluxT15sd7kMiv6yRGlsidm4Fh_vWV-YfMsgFINkmY0kdDuPOHGs0qRVz25yxYWmRxFShOcI16BWv0_4NQdpEtXNFYjgNc9JN7N5MV46fUmQJrhsub0C9FNZFLCShgg-ha8AFUQlpZ0zX5x8ZvBWapKEr9usFZa-qW3q2D_jpGL_KkIzkH1lcLlqnLxovVG6fgvM-UlVVzAVw09Dioa0DSUSEFG8h14YHFZTB5-Bw"></a></div><div class="flex-1 flex flex-col justify-center"><div class="flex justify-end items-center py-1.5 gap-2 md:gap-4 text-xs"><a class="hidden sm:inline-flex items-center gap-1.5 font-medium text-on-surface-variant hover:text-[#002395] transition-colors px-2 py-1 rounded hover:bg-surface-container-low" href="tel:+22892136161"><span class="material-symbols-outlined text-base text-[#002395]">call</span><span>Appeler</span></a><a class="hidden sm:inline-flex items-center gap-1.5 font-medium text-[#16a34a] hover:bg-green-50 transition-colors px-2 py-1 rounded" href="https://wa.me/22892136161"><span class="material-symbols-outlined text-base">chat</span><span>WhatsApp</span></a><a class="bg-[#002395] text-white px-3.5 py-1.5 rounded-md text-xs font-semibold hover:bg-[#001360] transition-colors inline-flex items-center gap-1.5 shadow-sm whitespace-nowrap" href="#devis"><span>Obtenir un Devis</span><span class="material-symbols-outlined text-sm">arrow_forward</span></a><button aria-label="Menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center p-1.5 rounded border border-[#002395]/20 text-[#002395] hover:bg-[#eef1fc]" id="mz-mobile-toggle" type="button"><span class="material-symbols-outlined text-xl">menu</span></button></div><div class="hidden lg:flex justify-end items-center border-t border-slate-200/70 py-3 gap-6 xl:gap-8"><a class="mz-nav-link is-active font-semibold text-[#002395] transition-colors tracking-tight text-sm xl:text-base whitespace-nowrap" href="index.html">Accueil</a><a class="mz-nav-link font-semibold text-on-surface-variant hover:text-[#002395] transition-colors tracking-tight text-sm xl:text-base whitespace-nowrap" href="A-propos.html">À propos</a><a class="mz-nav-link font-semibold text-on-surface-variant hover:text-[#002395] transition-colors tracking-tight text-sm xl:text-base whitespace-nowrap" href="index.html#activites">Activités</a><a class="mz-nav-link font-semibold text-on-surface-variant hover:text-[#002395] transition-colors tracking-tight text-sm xl:text-base whitespace-nowrap" href="index.html#localisations">Nos Agences</a><a class="mz-nav-link font-semibold text-on-surface-variant hover:text-[#002395] transition-colors tracking-tight text-sm xl:text-base whitespace-nowrap" href="partenaires.html">Partenaires</a><a class="mz-nav-link font-semibold text-on-surface-variant hover:text-[#002395] transition-colors tracking-tight text-sm xl:text-base whitespace-nowrap" href="recrutement.html">Recrutement</a></div></div></div><div class="hidden lg:hidden bg-white border-t border-[#002395]/15 px-margin-mobile py-4 shadow-md" id="mz-mobile-menu"><div class="flex flex-col gap-2 text-sm"><a class="font-semibold text-[#002395] border-l-4 border-[#DC2626] pl-3 py-1.5" href="index.html">Accueil</a><a class="font-semibold text-on-surface-variant hover:text-[#002395] pl-3 py-1.5" href="A-propos.html">À propos</a><a class="font-semibold text-on-surface-variant hover:text-[#002395] pl-3 py-1.5" href="index.html#activites">Activités</a><a class="font-semibold text-on-surface-variant hover:text-[#002395] pl-3 py-1.5" href="index.html#localisations">Nos Agences</a><a class="font-semibold text-on-surface-variant hover:text-[#002395] pl-3 py-1.5" href="partenaires.html">Partenaires</a><a class="font-semibold text-on-surface-variant hover:text-[#002395] pl-3 py-1.5" href="recrutement.html">Recrutement</a></div></div></nav>
+<!-- Hero Section -->
+<header class="relative bg-white border-b border-outline-variant/60 overflow-hidden"><img alt="" aria-hidden="true" class="pointer-events-none select-none absolute -left-16 top-1/2 -translate-y-1/2 w-[420px] md:w-[560px] max-w-none opacity-[0.045] mix-blend-multiply z-0 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkJExP1tbIJPfJG2QcgSRt_ID984l1zMAfFF-PtuSOGboLcUWDO5UJSSUcBM3My1ZWA6_3FjdvnnVvVRSUBd4NmIt9xq3q-pBCJfC_xb_aF6FM6yer4E6jk_pxuIbushnfJL8WeulZiasy1YhNqLObadTrNAo-3bd-N8VD8abf1CxXJZCOMKbmGUX_WACrYKWk_Ww37yPBGdWMDIjxB66x6YG_0IRf3BTQD3ZCHuhvRaeFuNZrbZHe9g">
+<!-- Kinetic 2D Flat-Design Mosaic Grid -->
+<div aria-hidden="true" class="absolute inset-0 overflow-hidden pointer-events-none z-0" id="hero-stepped-frieze"><div class="frieze-grid"><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-blue-pale"></div><div class="frieze-tile ft-blue-light"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-red-pale"></div><div class="frieze-tile ft-blue-mid frieze-down" style="animation-delay: 0.4s;"></div><div class="frieze-tile ft-blue"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-blue-pale"></div><div class="frieze-tile ft-red-light frieze-left" style="animation-delay: 1.1s;"></div><div class="frieze-tile ft-red"></div><div class="frieze-tile ft-blue-light"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-white"></div><div class="frieze-tile ft-blue-light"></div><div class="frieze-tile ft-blue-mid"></div><div class="frieze-tile ft-red-mid"></div><div class="frieze-tile ft-blue"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-blue-pale"></div><div class="frieze-tile ft-red-pale"></div><div class="frieze-tile ft-blue-light frieze-up" style="animation-delay: 0.8s;"></div><div class="frieze-tile ft-blue"></div><div class="frieze-tile ft-white"></div><div class="frieze-tile ft-red-light"></div><div class="frieze-tile ft-blue-mid"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-blue-pale"></div><div class="frieze-tile ft-blue-light"></div><div class="frieze-tile ft-red-mid frieze-right" style="animation-delay: 1.5s;"></div><div class="frieze-tile ft-red"></div><div class="frieze-tile ft-blue-pale"></div><div class="frieze-tile ft-blue-mid"></div><div class="frieze-tile ft-red-pale"></div><div class="frieze-tile ft-blue"></div><div class="frieze-tile ft-blue-light"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-empty"></div><div class="frieze-tile ft-red-pale"></div><div class="frieze-tile ft-blue-pale"></div><div class="frieze-tile ft-blue-light"></div><div class="frieze-tile ft-blue"></div><div class="frieze-tile ft-white"></div><div class="frieze-tile ft-red-light frieze-left" style="animation-delay: 2.1s;"></div><div class="frieze-tile ft-blue-mid"></div><div class="frieze-tile ft-blue-light"></div><div class="frieze-tile ft-red"></div><div class="frieze-tile ft-red-mid"></div><div class="frieze-tile ft-blue-pale"></div><div class="frieze-tile ft-blue"></div><div class="frieze-tile ft-blue-pale"></div><div class="frieze-tile ft-red-pale"></div><div class="frieze-tile ft-blue-light frieze-up" style="animation-delay: 0.2s;"></div><div class="frieze-tile ft-blue-mid"></div><div class="frieze-tile ft-red"></div><div class="frieze-tile ft-red-light"></div><div class="frieze-tile ft-blue"></div><div class="frieze-tile ft-blue-pale"></div><div class="frieze-tile ft-white"></div><div class="frieze-tile ft-blue-light"></div><div class="frieze-tile ft-red-mid"></div><div class="frieze-tile ft-blue"></div><div class="frieze-tile ft-blue-mid"></div><div class="frieze-tile ft-red-pale frieze-right" style="animation-delay: 0.9s;"></div><div class="frieze-tile ft-blue-light"></div><div class="frieze-tile ft-red"></div></div></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10 pt-6 md:pt-8 pb-16 lg:pb-24"><div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-0 items-center"><div class="lg:pr-12 space-y-6"><h1 class="text-4xl md:text-5xl lg:text-[64px] font-headline-display text-[#002395] leading-[1.06] font-bold tracking-tight">L'<span class="text-[#DC2626] relative inline-block">Excellence<span class="absolute -bottom-1 left-0 w-full h-1.5 bg-[#DC2626]/25 rounded-full"></span></span> Du Verre et du Design</h1></div><div class="lg:pl-12 lg:border-l lg:border-[#002395]/20 space-y-7"><p class="text-body-lg font-body-lg text-on-surface-variant leading-relaxed">Miroiterie, vitrerie et matériaux de construction : l'expertise technique au service de vos projets architecturaux.</p><div class="flex flex-wrap items-center gap-3.5"><a class="bg-white border-2 border-[#002395] text-[#002395] px-6 py-3.5 rounded-lg text-sm font-semibold hover:bg-[#002395]/5 inline-flex items-center gap-2 transition-colors" href="#activites"><span>Découvrir nos Activités</span><span class="material-symbols-outlined text-lg text-[#DC2626]">explore</span></a></div><div class="bg-white border-2 border-[#002395]/20 rounded-xl p-4 space-y-3 shadow-sm"><div class="flex items-center justify-between border-b border-[#002395]/15 pb-2.5"><div class="flex items-center gap-2"><span class="font-headline-md text-[#002395] font-bold text-sm">Liaison Directe</span></div></div><div class="grid grid-cols-1 sm:grid-cols-2 gap-3"><a class="flex items-center justify-between p-3 bg-white rounded-lg border border-[#002395]/25 hover:border-[#002395] transition-colors group" href="tel:+22892136161"><div><span class="text-[10px] font-medium text-[#002395]/70 uppercase tracking-wider block">Ligne Vocale</span><span class="text-sm font-semibold text-[#002395]">+228 92 13 61 61</span></div><span class="material-symbols-outlined text-lg text-[#DC2626]">call</span></a><a class="flex items-center justify-between p-3 bg-white rounded-lg border border-[#002395]/25 hover:border-[#DC2626] transition-colors group" href="https://wa.me/22892136161"><div><span class="text-[10px] font-medium text-[#002395]/70 uppercase tracking-wider block">Réseau Crypté</span><span class="text-sm font-semibold text-[#002395]">WhatsApp Direct</span></div><span class="material-symbols-outlined text-lg text-[#25D366]">chat</span></a></div></div></div></div></div>
+</header>
+<!-- Architectural Glass Showcase Section -->
+<section class="relative w-full overflow-hidden" id="tiktok-section"><div aria-hidden="true" class="pointer-events-none absolute inset-0 z-0 overflow-hidden"><div class="absolute top-0 left-0 grid grid-cols-4 grid-rows-3"><div class="w-12 h-12 bg-[#002395]"></div><div class="w-12 h-12 bg-[#4d69c4]"></div><div class="w-12 h-12 bg-[#eef1fc]"></div><div class="w-12 h-12 bg-transparent"></div><div class="w-12 h-12 bg-[#E30613]"></div><div class="w-12 h-12 bg-[#fecaca]"></div><div class="w-12 h-12 bg-transparent"></div><div class="w-12 h-12 bg-transparent"></div><div class="w-12 h-12 bg-[#eef1fc]"></div><div class="w-12 h-12 bg-transparent"></div><div class="w-12 h-12 bg-transparent"></div><div class="w-12 h-12 bg-transparent"></div></div><div class="absolute bottom-0 right-0 grid grid-cols-4 grid-rows-3"><div class="w-12 h-12 bg-transparent"></div><div class="w-12 h-12 bg-transparent"></div><div class="w-12 h-12 bg-transparent"></div><div class="w-12 h-12 bg-[#eef1fc]"></div><div class="w-12 h-12 bg-transparent"></div><div class="w-12 h-12 bg-transparent"></div><div class="w-12 h-12 bg-[#fecaca]"></div><div class="w-12 h-12 bg-[#E30613]"></div><div class="w-12 h-12 bg-transparent"></div><div class="w-12 h-12 bg-[#eef1fc]"></div><div class="w-12 h-12 bg-[#4d69c4]"></div><div class="w-12 h-12 bg-[#002395]"></div></div></div><div class="relative w-full aspect-video z-10 overflow-hidden"><video autoplay class="absolute inset-0 w-full h-full object-cover" loop muted playsinline poster="images/image_1.png"><source src="images/Vidéo MZ.mp4" type="video/mp4"/></video><div aria-hidden="true" class="absolute inset-0 bg-[#002395]/35 pointer-events-none"></div></div><div aria-hidden="true" class="pointer-events-none absolute inset-0 z-20 overflow-hidden"><div class="absolute top-0 right-0 grid grid-cols-4 grid-rows-3"><div class="w-10 h-10 md:w-14 md:h-14 bg-transparent"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-[#eef1fc]/90"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-[#4d69c4]/90"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-[#002395]"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-transparent"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-transparent"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-[#E30613]"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-[#fecaca]/90"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-transparent"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-transparent"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-transparent"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-[#002395]/90"></div></div><div class="absolute bottom-0 left-0 grid grid-cols-4 grid-rows-3"><div class="w-10 h-10 md:w-14 md:h-14 bg-[#E30613]/90"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-transparent"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-transparent"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-transparent"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-[#fecaca]/90"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-[#002395]"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-transparent"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-transparent"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-[#002395]"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-[#4d69c4]/90"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-[#eef1fc]/90"></div><div class="w-10 h-10 md:w-14 md:h-14 bg-transparent"></div></div></div></section>
+<!-- Activities / Services Section (Asymmetric Modular Mosaic Grid) -->
+<section class="py-16 lg:py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto border-t border-[#e2e8f0] bg-[#ffffff] relative overflow-hidden" id="activites"><img alt="" aria-hidden="true" class="pointer-events-none select-none absolute -right-20 top-1/2 -translate-y-1/2 w-[460px] md:w-[620px] max-w-none opacity-[0.045] mix-blend-multiply z-0 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkJExP1tbIJPfJG2QcgSRt_ID984l1zMAfFF-PtuSOGboLcUWDO5UJSSUcBM3My1ZWA6_3FjdvnnVvVRSUBd4NmIt9xq3q-pBCJfC_xb_aF6FM6yer4E6jk_pxuIbushnfJL8WeulZiasy1YhNqLObadTrNAo-3bd-N8VD8abf1CxXJZCOMKbmGUX_WACrYKWk_Ww37yPBGdWMDIjxB66x6YG_0IRf3BTQD3ZCHuhvRaeFuNZrbZHe9g"><div aria-hidden="true" class="absolute inset-0 pointer-events-none z-0 overflow-hidden" id="activites-bg-mosaic"><style>.act-tile { will-change: transform, background-color; } @keyframes actSlideRight { 0%, 15% { transform: translateX(0); background-color: #cfd8f7; } 35%, 60% { transform: translateX(64px); background-color: #4d69c4; } 80%, 100% { transform: translateX(0); background-color: #cfd8f7; } } @keyframes actSlideLeft { 0%, 18% { transform: translateX(0); background-color: #fecaca; } 38%, 62% { transform: translateX(-64px); background-color: #f87171; } 82%, 100% { transform: translateX(0); background-color: #fecaca; } } @keyframes actSlideUp { 0%, 12% { transform: translateY(0); background-color: #eef1fc; } 32%, 58% { transform: translateY(-64px); background-color: #002395; } 78%, 100% { transform: translateY(0); background-color: #eef1fc; } } @keyframes actSlideDown { 0%, 20% { transform: translateY(0); background-color: #fef2f2; } 40%, 65% { transform: translateY(64px); background-color: #DC2626; } 85%, 100% { transform: translateY(0); background-color: #fef2f2; } } .act-slide-right { animation: actSlideRight 9.2s ease-in-out infinite; } .act-slide-left { animation: actSlideLeft 10.4s ease-in-out infinite; } .act-slide-up { animation: actSlideUp 9.8s ease-in-out infinite; } .act-slide-down { animation: actSlideDown 11s ease-in-out infinite; } @media (prefers-reduced-motion: reduce) { .act-slide-right, .act-slide-left, .act-slide-up, .act-slide-down { animation: none !important; transform: none !important; } }</style><div style="position: absolute; top: 0px; right: 0px; display: grid; grid-template-columns: repeat(7, 64px); grid-template-rows: repeat(4, 64px); gap: 0px;"><div style="background: transparent;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div class="act-tile act-slide-left" style="background: #eef1fc; animation-delay: 0.4s;"></div><div class="act-tile act-slide-down" style="background: #cfd8f7; animation-delay: 1.2s;"></div><div style="background: #4d69c4;"></div><div style="background: #002395;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div class="act-tile act-slide-down" style="background: #fef2f2; animation-delay: 0.8s;"></div><div class="act-tile act-slide-left" style="background: #fecaca; animation-delay: 2.1s;"></div><div style="background: #ffffff;"></div><div style="background: #f87171;"></div><div style="background: #DC2626;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div class="act-tile act-slide-up" style="background: #eef1fc; animation-delay: 1.6s;"></div><div class="act-tile act-slide-right" style="background: #cfd8f7; animation-delay: 0.5s;"></div><div style="background: #002395;"></div><div style="background: #4d69c4;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div class="act-tile act-slide-down" style="background: #fef2f2; animation-delay: 2.6s;"></div><div class="act-tile act-slide-left" style="background: #fecaca; animation-delay: 1.4s;"></div><div style="background: #eef1fc;"></div></div><div style="position: absolute; bottom: 0px; left: 0px; display: grid; grid-template-columns: repeat(7, 64px); grid-template-rows: repeat(4, 64px); gap: 0px;"><div class="act-tile act-slide-up" style="background: #eef1fc; animation-delay: 0.7s;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div class="act-tile act-slide-right" style="background: #cfd8f7; animation-delay: 1.5s;"></div><div style="background: #4d69c4;"></div><div class="act-tile act-slide-down" style="background: #fef2f2; animation-delay: 0.3s;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div style="background: #002395;"></div><div style="background: #ffffff;"></div><div class="act-tile act-slide-left" style="background: #fecaca; animation-delay: 2.2s;"></div><div style="background: #f87171;"></div><div class="act-tile act-slide-up" style="background: #eef1fc; animation-delay: 1.1s;"></div><div style="background: transparent;"></div><div style="background: transparent;"></div><div style="background: #DC2626;"></div><div style="background: #4d69c4;"></div><div style="background: #002395;"></div><div class="act-tile act-slide-right" style="background: #cfd8f7; animation-delay: 2.8s;"></div><div class="act-tile act-slide-down" style="background: #fef2f2; animation-delay: 1.9s;"></div><div class="act-tile act-slide-left" style="background: #fecaca; animation-delay: 0.9s;"></div><div style="background: #eef1fc;"></div></div></div>
+<style>
+    .mz-mosaic-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 220px;
+      grid-auto-flow: dense;
+      gap: 1px;
+      background-color: #e2e8f0;
+      border: 1px solid #e2e8f0;
+    }
+    @media (max-width: 1024px) {
+      .mz-mosaic-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 200px;
+      }
+    }
+    @media (max-width: 640px) {
+      .mz-mosaic-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 240px;
+      }
+      .mz-tile-2x2, .mz-tile-2x1, .mz-tile-1x2 {
+        grid-column: span 1 !important;
+        grid-row: span 1 !important;
+      }
+    }
+    .mz-tile-2x2 { grid-column: span 2; grid-row: span 2; }
+    .mz-tile-2x1 { grid-column: span 2; grid-row: span 1; }
+    .mz-tile-1x2 { grid-column: span 1; grid-row: span 2; }
+    .mz-tile-1x1 { grid-column: span 1; grid-row: span 1; }
+
+    .mz-tile {
+      position: relative;
+      overflow: hidden;
+      background-color: #eef1fc;
+      border-radius: 0;
+      cursor: pointer;
+      transition: transform 0.8s ease-in-out;
+      will-change: transform;
+    }
+    .mz-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 0;
+    }
+
+    /* Sliding Color Panel (Volet Couleur) */
+    .mz-panel {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.5rem;
+      border-radius: 0;
+      transition: transform 0.7s ease-in-out;
+      will-change: transform;
+    }
+    .mz-panel[data-dir="left"] { transform: translateX(-100%); }
+    .mz-panel[data-dir="right"] { transform: translateX(100%); }
+    .mz-panel[data-dir="top"] { transform: translateY(-100%); }
+    .mz-panel[data-dir="bottom"] { transform: translateY(100%); }
+
+    .mz-tile.is-open .mz-panel,
+    .mz-tile:hover .mz-panel,
+    .mz-tile:focus-within .mz-panel {
+      transform: translate(0, 0);
+    }
+
+    /* Logo-exclusive color themes */
+    .mz-theme-blue {
+      background-color: #002395;
+      color: #ffffff;
+    }
+    .mz-theme-navy {
+      background-color: #001763;
+      color: #ffffff;
+    }
+    .mz-theme-red {
+      background-color: #DC2626;
+      color: #ffffff;
+    }
+    .mz-theme-crimson {
+      background-color: #991b1b;
+      color: #ffffff;
+    }
+    .mz-theme-pale-blue {
+      background-color: #eef1fc;
+      color: #0f172a;
+    }
+    .mz-theme-pale-red {
+      background-color: #fef2f2;
+      color: #0f172a;
+    }
+
+    /* Subtle orthogonal shift for select adjacent tiles */
+    .mz-tile.ortho-shift-x { transform: translateX(4px); }
+    .mz-tile.ortho-shift-y { transform: translateY(-4px); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .mz-tile,
+      .mz-panel {
+        transition: none !important;
+      }
+      .mz-tile.ortho-shift-x,
+      .mz-tile.ortho-shift-y {
+        transform: none !important;
+      }
+    }
+  </style>
+<!-- Minimal Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6 pb-6 border-b border-[#e2e8f0] relative z-10">
+<div class="max-w-2xl space-y-2">
+<span class="text-xs font-mono font-semibold text-[#DC2626] uppercase tracking-wider">Catalogue Architectural</span>
+<h2 class="text-3xl md:text-5xl font-headline-display text-[#002395] font-bold tracking-tight">Produits &amp; Modèles</h2>
+<p class="text-body-md text-[#0f172a]/75">Miroiterie de précision, vitrerie de sécurité et menuiserie aluminium pour chantiers au Togo.</p>
+</div>
+</div>
+<!-- Asymmetric Modular Mosaic Grid -->
+<div class="mz-mosaic-grid relative z-10" id="mz-catalogue-mosaic">
+<!-- Tile 1: 2x2 -->
+<div class="mz-tile mz-tile-2x2" data-cat="vitrerie" tabindex="0">
+<img alt="Vitres et Verres Spéciaux" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6aXcTXHW_XY_P_oVkdpUYaZoA_32l1DF6T2uBM4rvBPzzW9_40fEp29D1w0IQeuehlGfB--u7kKGvHvbmHwo54o5xZjljrQIQiF0mxO4j-jeRMmO3fhct3fDyA5vjuqmORLj1-GJ-TEngAn1AddPU_AK6bDZvGWVU18bRI-W2fG1cMMrgYrhrxpc--g5zfIudRiJxRP31ZOLeAoedi2m4-dcGwn7UdJvkS9oxhRFU">
+<div class="mz-panel mz-theme-blue" data-dir="left">
+<div class="space-y-3">
+<span class="inline-block text-[11px] font-mono font-semibold uppercase tracking-wider px-2 py-1 bg-[#ffffff] text-[#002395]">Vitrerie</span>
+<h3 class="text-2xl md:text-3xl font-headline-md font-bold text-[#ffffff]">Vitres &amp; Verres Spéciaux</h3>
+<p class="text-sm text-[#eef1fc] leading-relaxed max-w-md">Plateaux simples, clairs et teintés (bleu, vert, gris, noir) disponibles en épaisseurs de 2mm à 12mm pour baies vitrées et façades.</p>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-[#ffffff]/20">
+<span class="text-xs font-mono text-[#eef1fc]">En stock • Lomé</span>
+<div class="flex items-center gap-2">
+<a class="bg-[#ffffff] text-[#002395] hover:bg-[#eef1fc] px-4 py-2 text-xs font-semibold transition-colors" href="#devis">Demander un devis</a>
+<a class="bg-[#DC2626] text-[#ffffff] hover:bg-[#991b1b] px-3 py-2 text-xs font-semibold transition-colors" href="https://wa.me/22892136161">WhatsApp</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Tile 2: 1x2 -->
+<div class="mz-tile mz-tile-1x2" data-cat="miroiterie" tabindex="0">
+<img alt="Miroirs et Plexiglas" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoIBoLw0M8T2gKiegsABUG0gAxxdxr1kVtuPosQ98EFaR0D0pAMV_ppYizXFbrADMf3nIIi5DEYIqzFJ5cOepDKmzhKtH_aJm4N6WmaUmpj_Cjd4IIvjS_jsZ-NuoPlD92ocaXRD6b7dfdw2XO0bn7mcv6hnJls_yvqjAONAJd6hggXVRfYC1XWSQSbjvU8PcxvVDLuiTJpvkAlxaKYC3fuhSqrlK7_KU2yajMZL5q">
+<div class="mz-panel mz-theme-red" data-dir="top">
+<div class="space-y-3">
+<span class="inline-block text-[11px] font-mono font-semibold uppercase tracking-wider px-2 py-1 bg-[#ffffff] text-[#DC2626]">Miroiterie</span>
+<h3 class="text-xl md:text-2xl font-headline-md font-bold text-[#ffffff]">Miroirs &amp; Plexiglas</h3>
+<p class="text-sm text-[#fef2f2] leading-relaxed">Miroirs haute réflexion, plaques Plexiglas, Glass films et panneaux Alucobond pour hôtels et showrooms.</p>
+</div>
+<div class="flex flex-col gap-2 pt-4 border-t border-[#ffffff]/20">
+<span class="text-xs font-mono text-[#fef2f2]">En stock • Lomé</span>
+<a class="bg-[#ffffff] text-[#DC2626] hover:bg-[#fef2f2] px-4 py-2 text-xs font-semibold text-center transition-colors" href="#devis">Demander un devis</a>
+</div>
+</div>
+</div>
+<!-- Tile 3: 1x1 -->
+<div class="mz-tile mz-tile-1x1" data-cat="vitrerie" tabindex="0">
+<img alt="Verre Triplex Sécurité" src="images/image_1.png">
+<div class="mz-panel mz-theme-pale-blue" data-dir="right">
+<div class="space-y-2">
+<span class="inline-block text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 bg-[#002395] text-[#ffffff]">Sécurité</span>
+<h3 class="text-lg font-headline-md font-bold text-[#002395]">Verre Triplex</h3>
+<p class="text-xs text-[#0f172a] leading-relaxed">Feuilleté haute résistance pour garde-corps et banques.</p>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-[#002395]/15">
+<span class="text-[11px] font-mono text-[#002395]">En stock</span>
+<a class="bg-[#002395] text-[#ffffff] px-3 py-1.5 text-xs font-semibold" href="#devis">Devis</a>
+</div>
+</div>
+</div>
+<!-- Tile 4: 1x1 -->
+<div class="mz-tile mz-tile-1x1 is-open" data-cat="alu" tabindex="0">
+<img alt="Quincaillerie et Fixations" src="images/image_2.png">
+<div class="mz-panel mz-theme-crimson" data-dir="bottom">
+<div class="space-y-2">
+<span class="inline-block text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 bg-[#ffffff] text-[#991b1b]">Accessoires • Pro</span>
+<h3 class="text-lg font-headline-md font-bold text-[#ffffff]">Quincaillerie</h3>
+<p class="text-xs text-[#fef2f2] leading-relaxed">Fixations inox, joints et accessoires de menuiserie.</p>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-[#ffffff]/20">
+<span class="text-[11px] font-mono text-[#fef2f2]">En stock</span>
+<a class="bg-[#ffffff] text-[#991b1b] px-3 py-1.5 text-xs font-semibold" href="#devis">Devis</a>
+</div>
+</div>
+</div>
+<!-- Tile 5: 2x1 -->
+<div class="mz-tile mz-tile-2x1" data-cat="alu" tabindex="0">
+<img alt="Profilés Aluminium Espagne" src="images/image_2.png">
+<div class="mz-panel mz-theme-navy" data-dir="left">
+<div class="space-y-2">
+<span class="inline-block text-[11px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 bg-[#DC2626] text-[#ffffff]">Menuiserie • Espagne</span>
+<h3 class="text-xl font-headline-md font-bold text-[#ffffff]">Profilés Aluminium</h3>
+<p class="text-xs text-[#eef1fc] leading-relaxed">Barres 6m d'origine espagnole certifiée pour coulissants, ouvrants et murs-rideaux.</p>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-[#ffffff]/20">
+<span class="text-xs font-mono text-[#eef1fc]">En stock • Lomé</span>
+<a class="bg-[#ffffff] text-[#001763] hover:bg-[#eef1fc] px-4 py-1.5 text-xs font-semibold transition-colors" href="#devis">Demander un devis</a>
+</div>
+</div>
+</div>
+<!-- Tile 6: 2x1 -->
+<div class="mz-tile mz-tile-2x1 is-open" data-cat="vitrerie" tabindex="0">
+<img alt="Découpe Sur Mesure" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6aXcTXHW_XY_P_oVkdpUYaZoA_32l1DF6T2uBM4rvBPzzW9_40fEp29D1w0IQeuehlGfB--u7kKGvHvbmHwo54o5xZjljrQIQiF0mxO4j-jeRMmO3fhct3fDyA5vjuqmORLj1-GJ-TEngAn1AddPU_AK6bDZvGWVU18bRI-W2fG1cMMrgYrhrxpc--g5zfIudRiJxRP31ZOLeAoedi2m4-dcGwn7UdJvkS9oxhRFU">
+<div class="mz-panel mz-theme-pale-red" data-dir="right">
+<div class="space-y-2">
+<span class="inline-block text-[11px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 bg-[#DC2626] text-[#ffffff]">Atelier • Sur Plan</span>
+<h3 class="text-xl font-headline-md font-bold text-[#0f172a]">Découpe Sur Mesure</h3>
+<p class="text-xs text-[#0f172a]/80 leading-relaxed">Découpe droite, arquée ou circulaire, ponçage des arêtes et perçage de précision sous 24h–48h.</p>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-[#DC2626]/20">
+<span class="text-xs font-mono text-[#991b1b]">Atelier • 24h–48h</span>
+<a class="bg-[#DC2626] text-[#ffffff] hover:bg-[#991b1b] px-4 py-1.5 text-xs font-semibold transition-colors" href="#devis">Demander un devis</a>
+</div>
+</div>
+</div>
+</div>
+<script>
+    (function () {
+      const mosaic = document.getElementById('mz-catalogue-mosaic');
+      if (!mosaic) return;
+      const tiles = Array.from(mosaic.querySelectorAll('.mz-tile'));
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let userHoveredTile = null;
+      let activeAutoTiles = [];
+
+      tiles.forEach((tile) => {
+        tile.addEventListener('mouseenter', () => {
+          userHoveredTile = tile;
+          tile.classList.add('is-open');
+        });
+        tile.addEventListener('mouseleave', () => {
+          if (userHoveredTile === tile) userHoveredTile = null;
+          if (!activeAutoTiles.includes(tile)) {
+            tile.classList.remove('is-open');
+          }
+        });
+        tile.addEventListener('click', (e) => {
+          if (e.target.closest('a')) return;
+          tile.classList.toggle('is-open');
+        });
+      });
+
+      if (prefersReduced) return;
+
+      // Calm automatic loop: open 1-2 panels, pause for reading, then retract
+      let cycleIndex = 0;
+      function runAutoCycle() {
+        activeAutoTiles.forEach((t) => {
+          if (t !== userHoveredTile) t.classList.remove('is-open');
+        });
+        activeAutoTiles = [];
+
+        const first = tiles[cycleIndex % tiles.length];
+        const second = tiles[(cycleIndex + 2) % tiles.length];
+        [first, second].forEach((t) => {
+          if (t && t !== userHoveredTile) {
+            t.classList.add('is-open');
+            activeAutoTiles.push(t);
+          }
+        });
+
+        cycleIndex = (cycleIndex + 1) % tiles.length;
+      }
+
+      setTimeout(runAutoCycle, 1200);
+      setInterval(runAutoCycle, 4200);
+
+      // Subtle localized orthogonal tile shift
+      let shiftStep = 0;
+      setInterval(() => {
+        tiles.forEach((t) => t.classList.remove('ortho-shift-x', 'ortho-shift-y'));
+        const tA = tiles[shiftStep % tiles.length];
+        const tB = tiles[(shiftStep + 3) % tiles.length];
+        if (tA && tA !== userHoveredTile) tA.classList.add('ortho-shift-x');
+        if (tB && tB !== userHoveredTile) tB.classList.add('ortho-shift-y');
+        setTimeout(() => {
+          if (tA) tA.classList.remove('ortho-shift-x');
+          if (tB) tB.classList.remove('ortho-shift-y');
+        }, 1600);
+        shiftStep = (shiftStep + 1) % tiles.length;
+      }, 5500);
+    })();
+  </script>
+</section>
+<!-- Nos Agences & Sièges (Flat 2D Editorial Mosaic with FLIP & Color Shutter Reveal) -->
+<section class="relative py-16 lg:py-24 bg-[#001459] text-white overflow-hidden" id="localisations"><div aria-hidden="true" class="pointer-events-none absolute inset-0 z-0 overflow-hidden"><style>@keyframes agencesTileRight { 0%, 15% { transform: translateX(0); opacity: 1; } 35%, 60% { transform: translateX(64px); opacity: 0.78; } 80%, 100% { transform: translateX(0); opacity: 1; } } @keyframes agencesTileLeft { 0%, 18% { transform: translateX(0); opacity: 1; } 38%, 62% { transform: translateX(-64px); opacity: 0.78; } 82%, 100% { transform: translateX(0); opacity: 1; } } @keyframes agencesTileUp { 0%, 12% { transform: translateY(0); opacity: 1; } 32%, 58% { transform: translateY(-64px); opacity: 0.8; } 78%, 100% { transform: translateY(0); opacity: 1; } } @keyframes agencesTileDown { 0%, 20% { transform: translateY(0); opacity: 1; } 40%, 65% { transform: translateY(64px); opacity: 0.8; } 85%, 100% { transform: translateY(0); opacity: 1; } } #localisations > div[aria-hidden="true"] .grid > div:not(.bg-transparent) { will-change: transform, opacity; animation: agencesTileLeft 9.6s ease-in-out infinite; } #localisations > div[aria-hidden="true"] .grid > div:not(.bg-transparent):nth-child(4n+2) { animation-name: agencesTileDown; animation-duration: 10.8s; animation-delay: 0.7s; } #localisations > div[aria-hidden="true"] .grid > div:not(.bg-transparent):nth-child(4n+3) { animation-name: agencesTileRight; animation-duration: 10.2s; animation-delay: 1.4s; } #localisations > div[aria-hidden="true"] .grid > div:not(.bg-transparent):nth-child(4n) { animation-name: agencesTileUp; animation-duration: 11.4s; animation-delay: 2.1s; } @media (prefers-reduced-motion: reduce) { #localisations > div[aria-hidden="true"] .grid > div:not(.bg-transparent) { animation: none !important; transform: none !important; opacity: 1 !important; } }</style><div class="absolute top-0 right-0 grid grid-cols-5 grid-rows-4"><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-white/10"></div><div class="w-16 h-16 bg-[#002395]/60"></div><div class="w-16 h-16 bg-[#002395]"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-[#DC2626]/25"></div><div class="w-16 h-16 bg-[#4d69c4]/30"></div><div class="w-16 h-16 bg-[#DC2626]/80"></div><div class="w-16 h-16 bg-[#DC2626]"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-white/5"></div><div class="w-16 h-16 bg-[#002395]/50"></div><div class="w-16 h-16 bg-[#4d69c4]/40"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-white/10"></div></div><div class="absolute bottom-0 left-0 grid grid-cols-5 grid-rows-4"><div class="w-16 h-16 bg-white/10"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-[#4d69c4]/40"></div><div class="w-16 h-16 bg-[#002395]/50"></div><div class="w-16 h-16 bg-white/5"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-[#DC2626]"></div><div class="w-16 h-16 bg-[#DC2626]/80"></div><div class="w-16 h-16 bg-[#4d69c4]/30"></div><div class="w-16 h-16 bg-[#DC2626]/25"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-[#002395]"></div><div class="w-16 h-16 bg-[#002395]/60"></div><div class="w-16 h-16 bg-white/10"></div><div class="w-16 h-16 bg-transparent"></div><div class="w-16 h-16 bg-transparent"></div></div></div>
+<style>
+    .agences-mosaic {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      grid-auto-rows: minmax(250px, auto);
+      gap: 1px;
+      background-color: rgba(255, 255, 255, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .agence-tile {
+      position: relative;
+      overflow: hidden;
+      border-radius: 0;
+      box-shadow: none;
+      will-change: transform;
+      background-color: #002395;
+    }
+    .agence-tile.is-main {
+      grid-column: span 12;
+      grid-row: span 2;
+      cursor: default;
+    }
+    .agence-tile.is-side {
+      grid-column: span 12;
+      grid-row: span 1;
+      min-height: 250px;
+      cursor: pointer;
+    }
+    @media (min-width: 1024px) {
+      .agence-tile.is-main {
+        grid-column: span 7;
+        grid-row: span 2;
+      }
+      .agence-tile.is-side {
+        grid-column: span 5;
+        grid-row: span 1;
+        min-height: 265px;
+      }
+    }
+
+    /* Side tile: background photo + sliding color shutter */
+    .agence-side-view {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 250px;
+    }
+    .agence-tile.is-main .agence-side-view {
+      display: none;
+    }
+    .agence-tile.is-side .agence-main-view {
+      display: none;
+    }
+
+    .agence-side-shutter {
+      position: absolute;
+      inset: 0;
+      transform: translateX(-100%);
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+    .agence-tile.is-side:hover .agence-side-shutter,
+    .agence-tile.is-side:focus-within .agence-side-shutter {
+      transform: translateX(0);
+    }
+
+    /* Main tile: solid color shutter that opens cleanly after FLIP */
+    .agence-main-view {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      background-color: #FFFFFF;
+      color: #001459;
+    }
+    .agence-main-shutter {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .agence-tile.shutter-closing .agence-main-shutter {
+      transform: translateY(16px);
+      opacity: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .agence-tile,
+      .agence-side-shutter,
+      .agence-main-shutter {
+        transition: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto relative z-10">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 mb-8 border-b border-white/20">
+<div class="max-w-2xl space-y-3">
+<span class="inline-block text-xs font-mono font-semibold text-[#FFFFFF] bg-[#D91E2A] px-2.5 py-1 uppercase tracking-wider">Réseau de Distribution • Lomé</span>
+<h2 class="text-3xl md:text-5xl font-headline-display text-white font-bold tracking-tight">Nos Agences &amp; Sièges</h2>
+<p class="text-sm md:text-base text-[#eef1fc] leading-relaxed">Cliquez sur une agence pour l'afficher en grand format, consulter ses coordonnées directes et envoyer votre demande sur WhatsApp.</p>
+</div>
+<div class="shrink-0 flex items-center gap-3">
+
+</div>
+</div>
+<!-- Modular Asymmetric Mosaic Grid -->
+<div class="agences-mosaic" id="agences-flip-grid">
+<!-- Tile 1: Assivito - Siège Social (Initially Main) -->
+<article class="agence-tile is-main" data-agence-address="AVEDJI - ADIDOADIN, Bd de la CEDEAO en face de l'immeuble DARAYI et complexe scolaire le JOURDAIN, Lomé" data-agence-digits="22890309578" data-agence-id="avedji" data-agence-name="AVEDJI — Annexe 1" data-agence-phone="+228 90 30 95 78">
+<div class="agence-side-view" tabindex="0">
+<img alt="Atelier Aluminium Avedji" class="w-full h-full object-cover block" src="images/image_2.png">
+<div class="absolute inset-0 bg-[#001459]/45 flex flex-col justify-between p-6">
+<span class="self-start text-[11px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#002395] text-white">Annexe</span>
+<div>
+<p class="text-xs font-mono text-white/85 uppercase tracking-wider">Lomé</p>
+<h3 class="text-2xl font-headline-md font-bold text-white">AVEDJI</h3>
+</div>
+</div>
+<div class="agence-side-shutter bg-[#D91E2A] p-6 flex flex-col justify-between">
+<div class="space-y-2">
+<span class="inline-block text-[11px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#FFFFFF] text-[#D91E2A]">Annexe • Lomé</span>
+<h3 class="text-2xl font-headline-md font-bold text-white">AVEDJI</h3>
+<p class="text-xs text-[#fef2f2]">Cliquez pour ouvrir les coordonnées &amp; le formulaire WhatsApp.</p>
+</div>
+<span class="inline-flex items-center gap-2 text-xs font-mono font-semibold uppercase tracking-wider text-white">
+<span>Activer cette agence</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</span>
+</div>
+</div>
+<div class="agence-main-view">
+<div class="agence-main-shutter p-6 md:p-8 flex flex-col justify-between h-full">
+<div class="space-y-5">
+<div class="flex flex-wrap items-start justify-between gap-4 border-b border-[#002395]/15 pb-4">
+<div>
+<span class="inline-block text-[11px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#002395] text-white">Annexe • Lomé</span>
+<h3 class="text-2xl md:text-3xl font-headline-md font-bold text-[#002395] mt-2">AVEDJI</h3>
+</div>
+<div class="flex items-center gap-2">
+<button class="copy-phone-btn inline-flex items-center gap-1.5 px-3 py-2 border border-[#002395] text-[#002395] hover:bg-[#002395] hover:text-white text-xs font-mono font-semibold transition-colors" data-phone="+228 90 30 95 78" type="button">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+<span class="copy-label">+228 90 30 95 78</span>
+</button>
+<a class="inline-flex items-center gap-1.5 px-3 py-2 bg-[#002395] text-white hover:bg-[#001459] text-xs font-mono font-semibold transition-colors" href="tel:+22890309578">
+<span class="material-symbols-outlined text-sm">call</span>
+<span>Appeler</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm bg-[#eef1fc] p-4 border-l-4 border-[#D91E2A]">
+<p class="flex items-start gap-2 text-[#001459]">
+<span class="material-symbols-outlined text-base text-[#D91E2A] shrink-0 mt-0.5">location_on</span>
+<span><strong>Adresse :</strong> AVEDJI - ADIDOADIN, Bd de la CEDEAO, en face de l'immeuble DARAYI et complexe scolaire le JOURDAIN</span>
+</p>
+<p class="flex items-start gap-2 text-[#001459]">
+<span class="material-symbols-outlined text-base text-[#D91E2A] shrink-0 mt-0.5">schedule</span>
+<span><strong>Horaires :</strong> Lun–Ven 08h–17h • Sam 08h–14h</span>
+</p>
+</div>
+</div>
+<form class="agence-wa-form mt-6 space-y-3 pt-5 border-t border-[#002395]/15">
+<div class="flex items-center justify-between">
+<span class="text-xs font-mono font-semibold uppercase tracking-wider text-[#D91E2A]">Contact Direct WhatsApp — Avedji</span>
+<span class="text-[11px] font-mono text-[#002395]/70">+228 90 30 95 78</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div>
+<label class="block text-[11px] font-mono font-semibold text-[#002395] uppercase tracking-wider mb-1">Nom complet</label>
+<input class="w-full bg-white border border-[#002395]/30 focus:border-[#002395] focus:ring-0 px-3 py-2 text-xs text-[#001459] rounded-none" name="nom" placeholder="Votre nom complet" required="" type="text">
+</div>
+<div>
+<label class="block text-[11px] font-mono font-semibold text-[#002395] uppercase tracking-wider mb-1">Téléphone / Email</label>
+<input class="w-full bg-white border border-[#002395]/30 focus:border-[#002395] focus:ring-0 px-3 py-2 text-xs text-[#001459] rounded-none" name="contact" placeholder="+228 92 13 61 61 ou email" required="" type="text">
+</div>
+</div>
+<div>
+<label class="block text-[11px] font-mono font-semibold text-[#002395] uppercase tracking-wider mb-1">Motif de demande ou message</label>
+<textarea class="w-full bg-white border border-[#002395]/30 focus:border-[#002395] focus:ring-0 px-3 py-2 text-xs text-[#001459] rounded-none" name="message" placeholder="Précisez votre besoin (vitrage, miroir, aluminium, devis)..." required="" rows="2"></textarea>
+</div>
+<button class="w-full bg-[#D91E2A] hover:bg-[#B91C1C] text-white py-3 px-4 text-xs font-mono font-semibold uppercase tracking-wider transition-colors flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined text-base">chat</span>
+<span>Envoyer à l'agence Avedji sur WhatsApp</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</form>
+</div>
+</div>
+</article><article class="agence-tile is-side" data-agence-address="ASSIVITO, 380 Rue de chemin de fer à côté de BROTHER HOME, Lomé" data-agence-digits="22892136161" data-agence-id="assivito" data-agence-name="ASSIVITO — Siège Social" data-agence-phone="+228 92 13 61 61">
+<!-- Side View (shown when small/medium) -->
+<div class="agence-side-view" tabindex="0">
+<img alt="Showroom Assivito Siège Social" class="w-full h-full object-cover block" src="images/image_3.png">
+<div class="absolute inset-0 bg-[#001459]/45 flex flex-col justify-between p-6">
+<span class="self-start text-[11px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#D91E2A] text-white">Siège Social</span>
+<div>
+<p class="text-xs font-mono text-white/85 uppercase tracking-wider">Lomé</p>
+<h3 class="text-2xl font-headline-md font-bold text-white">ASSIVITO</h3>
+</div>
+</div>
+<div class="agence-side-shutter bg-[#002395] p-6 flex flex-col justify-between">
+<div class="space-y-2">
+<span class="inline-block text-[11px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#FFFFFF] text-[#002395]">Siège Social • Lomé</span>
+<h3 class="text-2xl font-headline-md font-bold text-white">ASSIVITO</h3>
+<p class="text-xs text-[#eef1fc]">Cliquez pour ouvrir les coordonnées &amp; le formulaire WhatsApp.</p>
+</div>
+<span class="inline-flex items-center gap-2 text-xs font-mono font-semibold uppercase tracking-wider text-white">
+<span>Activer cette agence</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</span>
+</div>
+</div>
+<!-- Main View (shown when large active) -->
+<div class="agence-main-view">
+<div class="agence-main-shutter p-6 md:p-8 flex flex-col justify-between h-full">
+<div class="space-y-5">
+<div class="flex flex-wrap items-start justify-between gap-4 border-b border-[#002395]/15 pb-4">
+<div>
+<span class="inline-block text-[11px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#D91E2A] text-white">Siège Social • Lomé</span>
+<h3 class="text-2xl md:text-3xl font-headline-md font-bold text-[#002395] mt-2">ASSIVITO</h3>
+</div>
+<div class="flex items-center gap-2">
+<button class="copy-phone-btn inline-flex items-center gap-1.5 px-3 py-2 border border-[#002395] text-[#002395] hover:bg-[#002395] hover:text-white text-xs font-mono font-semibold transition-colors" data-phone="+228 92 13 61 61" type="button">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+<span class="copy-label">+228 92 13 61 61</span>
+</button>
+<a class="inline-flex items-center gap-1.5 px-3 py-2 bg-[#002395] text-white hover:bg-[#001459] text-xs font-mono font-semibold transition-colors" href="tel:+22892136161">
+<span class="material-symbols-outlined text-sm">call</span>
+<span>Appeler</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm bg-[#eef1fc] p-4 border-l-4 border-[#002395]">
+<p class="flex items-start gap-2 text-[#001459]">
+<span class="material-symbols-outlined text-base text-[#D91E2A] shrink-0 mt-0.5">location_on</span>
+<span><strong>Adresse :</strong> ASSIVITO, 380 Rue de chemin de fer, à côté de BROTHER HOME • Tél/WA : 92 13 61 61 / 90 30 95 75</span>
+</p>
+<p class="flex items-start gap-2 text-[#001459]">
+<span class="material-symbols-outlined text-base text-[#D91E2A] shrink-0 mt-0.5">schedule</span>
+<span><strong>Horaires :</strong> Lun–Ven 08h–17h • Sam 08h–14h</span>
+</p>
+</div>
+</div>
+<form class="agence-wa-form mt-6 space-y-3 pt-5 border-t border-[#002395]/15">
+<div class="flex items-center justify-between">
+<span class="text-xs font-mono font-semibold uppercase tracking-wider text-[#D91E2A]">Contact Direct WhatsApp — Assivito</span>
+<span class="text-[11px] font-mono text-[#002395]/70">+228 92 13 61 61</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div>
+<label class="block text-[11px] font-mono font-semibold text-[#002395] uppercase tracking-wider mb-1">Nom complet</label>
+<input class="w-full bg-white border border-[#002395]/30 focus:border-[#002395] focus:ring-0 px-3 py-2 text-xs text-[#001459] rounded-none" name="nom" placeholder="Votre nom complet" required="" type="text">
+</div>
+<div>
+<label class="block text-[11px] font-mono font-semibold text-[#002395] uppercase tracking-wider mb-1">Téléphone / Email</label>
+<input class="w-full bg-white border border-[#002395]/30 focus:border-[#002395] focus:ring-0 px-3 py-2 text-xs text-[#001459] rounded-none" name="contact" placeholder="+228 92 13 61 61 ou email" required="" type="text">
+</div>
+</div>
+<div>
+<label class="block text-[11px] font-mono font-semibold text-[#002395] uppercase tracking-wider mb-1">Motif de demande ou message</label>
+<textarea class="w-full bg-white border border-[#002395]/30 focus:border-[#002395] focus:ring-0 px-3 py-2 text-xs text-[#001459] rounded-none" name="message" placeholder="Précisez votre besoin (vitrage, miroir, aluminium, devis)..." required="" rows="2"></textarea>
+</div>
+<button class="w-full bg-[#D91E2A] hover:bg-[#B91C1C] text-white py-3 px-4 text-xs font-mono font-semibold uppercase tracking-wider transition-colors flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined text-base">chat</span>
+<span>Envoyer à l'agence Assivito sur WhatsApp</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</form>
+</div>
+</div>
+</article><article class="agence-tile is-side" data-agence-address="10 Rue de chemin de fer, Marché Assivito, immeuble ECOBANK Assivito, Lomé" data-agence-digits="22870631224" data-agence-id="assivito-ecobank" data-agence-name="ASSIVITO — ECOBANK (Annexe 2)" data-agence-phone="+228 70 63 12 24">
+<div class="agence-side-view" tabindex="0">
+<img alt="Annexe 2 Assivito ECOBANK" class="w-full h-full object-cover block" src="images/image_4.png">
+<div class="absolute inset-0 bg-[#001459]/45 flex flex-col justify-between p-6">
+<span class="self-start text-[11px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#1E3A8A] text-white">Annexe 2</span>
+<div>
+<p class="text-xs font-mono text-white/85 uppercase tracking-wider">Lomé</p>
+<h3 class="text-2xl font-headline-md font-bold text-white">ASSIVITO - ECOBANK</h3>
+</div>
+</div>
+<div class="agence-side-shutter bg-[#001459] p-6 flex flex-col justify-between">
+<div class="space-y-2">
+<span class="inline-block text-[11px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#D91E2A] text-white">Annexe 2 • Lomé</span>
+<h3 class="text-2xl font-headline-md font-bold text-white">ASSIVITO - ECOBANK</h3>
+<p class="text-xs text-[#eef1fc]">Cliquez pour ouvrir les coordonnées &amp; le formulaire WhatsApp.</p>
+</div>
+<span class="inline-flex items-center gap-2 text-xs font-mono font-semibold uppercase tracking-wider text-white">
+<span>Activer cette agence</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</span>
+</div>
+</div>
+<div class="agence-main-view">
+<div class="agence-main-shutter p-6 md:p-8 flex flex-col justify-between h-full">
+<div class="space-y-5">
+<div class="flex flex-wrap items-start justify-between gap-4 border-b border-[#002395]/15 pb-4">
+<div>
+<span class="inline-block text-[11px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#1E3A8A] text-white">Annexe 2 • Lomé</span>
+<h3 class="text-2xl md:text-3xl font-headline-md font-bold text-[#002395] mt-2">ASSIVITO - ECOBANK</h3>
+</div>
+<div class="flex items-center gap-2">
+<button class="copy-phone-btn inline-flex items-center gap-1.5 px-3 py-2 border border-[#002395] text-[#002395] hover:bg-[#002395] hover:text-white text-xs font-mono font-semibold transition-colors" data-phone="+228 70 63 12 24" type="button">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+<span class="copy-label">+228 70 63 12 24</span>
+</button>
+<a class="inline-flex items-center gap-1.5 px-3 py-2 bg-[#002395] text-white hover:bg-[#001459] text-xs font-mono font-semibold transition-colors" href="tel:+22870631224">
+<span class="material-symbols-outlined text-sm">call</span>
+<span>Appeler</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm bg-[#eef1fc] p-4 border-l-4 border-[#002395]">
+<p class="flex items-start gap-2 text-[#001459]">
+<span class="material-symbols-outlined text-base text-[#D91E2A] shrink-0 mt-0.5">location_on</span>
+<span><strong>Adresse :</strong> 10 Rue de chemin de fer, Marché Assivito, immeuble ECOBANK Assivito</span>
+</p>
+<p class="flex items-start gap-2 text-[#001459]">
+<span class="material-symbols-outlined text-base text-[#D91E2A] shrink-0 mt-0.5">schedule</span>
+<span><strong>Horaires :</strong> Lun–Ven 08h–17h • Sam 08h–14h</span>
+</p>
+</div>
+</div>
+<form class="agence-wa-form mt-6 space-y-3 pt-5 border-t border-[#002395]/15">
+<div class="flex items-center justify-between">
+<span class="text-xs font-mono font-semibold uppercase tracking-wider text-[#D91E2A]">Contact Direct WhatsApp — Assivito ECOBANK</span>
+<span class="text-[11px] font-mono text-[#002395]/70">+228 70 63 12 24</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div>
+<label class="block text-[11px] font-mono font-semibold text-[#002395] uppercase tracking-wider mb-1">Nom complet</label>
+<input class="w-full bg-white border border-[#002395]/30 focus:border-[#002395] focus:ring-0 px-3 py-2 text-xs text-[#001459] rounded-none" name="nom" placeholder="Votre nom complet" required="" type="text">
+</div>
+<div>
+<label class="block text-[11px] font-mono font-semibold text-[#002395] uppercase tracking-wider mb-1">Téléphone / Email</label>
+<input class="w-full bg-white border border-[#002395]/30 focus:border-[#002395] focus:ring-0 px-3 py-2 text-xs text-[#001459] rounded-none" name="contact" placeholder="+228 92 13 61 61 ou email" required="" type="text">
+</div>
+</div>
+<div>
+<label class="block text-[11px] font-mono font-semibold text-[#002395] uppercase tracking-wider mb-1">Motif de demande ou message</label>
+<textarea class="w-full bg-white border border-[#002395]/30 focus:border-[#002395] focus:ring-0 px-3 py-2 text-xs text-[#001459] rounded-none" name="message" placeholder="Précisez votre besoin (vitrage, miroir, aluminium, devis)..." required="" rows="2"></textarea>
+</div>
+<button class="w-full bg-[#D91E2A] hover:bg-[#B91C1C] text-white py-3 px-4 text-xs font-mono font-semibold uppercase tracking-wider transition-colors flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined text-base">chat</span>
+<span>Envoyer à Assivito - ECOBANK sur WhatsApp</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</form>
+</div>
+</div>
+</article>
+<!-- Tile 2: Avedji - Annexe (Initially Side) -->
+
+<!-- Tile 3: Assivito - ECOBANK (Annexe 2) (Initially Side) -->
+
+</div>
+</div>
+<script>
+    (function () {
+      const grid = document.getElementById('agences-flip-grid');
+      if (!grid) return;
+
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const statusText = document.getElementById('agence-status-text');
+      const statusDot = document.getElementById('agence-status-dot');
+
+      let isAnimating = false;
+      let isHovered = false;
+      let isFocused = false;
+
+      function updateStatusUI() {
+        const paused = isHovered || isFocused;
+        if (statusText) {
+          statusText.textContent = paused ? 'Rotation auto : En pause' : 'Rotation auto : Active';
+        }
+        if (statusDot) {
+          statusDot.style.backgroundColor = paused ? '#D91E2A' : '#FFFFFF';
+        }
+      }
+
+      function activateTile(targetTile) {
+        if (isAnimating) return;
+        const currentTiles = Array.from(grid.querySelectorAll('.agence-tile'));
+        const currentMain = currentTiles[0];
+        if (!targetTile || targetTile === currentMain) return;
+
+        // 1. First: record initial bounding rects
+        const firstRects = new Map();
+        currentTiles.forEach((tile) => {
+          firstRects.set(tile, tile.getBoundingClientRect());
+        });
+
+        // 2. Mutate DOM & classes: move targetTile to first position
+        targetTile.classList.add('shutter-closing');
+        grid.insertBefore(targetTile, currentMain);
+
+        const updatedTiles = Array.from(grid.querySelectorAll('.agence-tile'));
+        updatedTiles.forEach((tile, idx) => {
+          if (idx === 0) {
+            tile.classList.remove('is-side');
+            tile.classList.add('is-main');
+          } else {
+            tile.classList.remove('is-main', 'shutter-closing');
+            tile.classList.add('is-side');
+          }
+        });
+
+        if (prefersReduced) {
+          targetTile.classList.remove('shutter-closing');
+          return;
+        }
+
+        isAnimating = true;
+
+        // 3. Last & 4. Invert
+        updatedTiles.forEach((tile) => {
+          const first = firstRects.get(tile);
+          const last = tile.getBoundingClientRect();
+          const dx = first.left - last.left;
+          const dy = first.top - last.top;
+          const sx = last.width ? first.width / last.width : 1;
+          const sy = last.height ? first.height / last.height : 1;
+
+          tile.style.transformOrigin = 'top left';
+          tile.style.transition = 'none';
+          tile.style.transform = `translate(${dx}px, ${dy}px) scale(${sx}, ${sy})`;
+        });
+
+        // Force reflow
+        void grid.offsetWidth;
+
+        // 5. Play
+        updatedTiles.forEach((tile) => {
+          tile.style.transition = 'transform 0.7s cubic-bezier(0.22, 1, 0.36, 1)';
+          tile.style.transform = 'none';
+        });
+
+        setTimeout(() => {
+          updatedTiles.forEach((tile) => {
+            tile.style.transition = '';
+            tile.style.transform = '';
+            tile.style.transformOrigin = '';
+          });
+          // Open color shutter cleanly after FLIP completes
+          targetTile.classList.remove('shutter-closing');
+          isAnimating = false;
+        }, 720);
+      }
+
+      // Click on side tile to activate it
+      grid.addEventListener('click', (e) => {
+        const tile = e.target.closest('.agence-tile');
+        if (!tile || tile.classList.contains('is-main')) return;
+        if (e.target.closest('a, button, input, textarea')) return;
+        activateTile(tile);
+      });
+
+      // Copy phone button
+      grid.querySelectorAll('.copy-phone-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const phone = btn.getAttribute('data-phone');
+          const label = btn.querySelector('.copy-label');
+          if (navigator.clipboard && phone) {
+            navigator.clipboard.writeText(phone).then(() => {
+              if (label) {
+                const orig = label.textContent;
+                label.textContent = 'Copié !';
+                setTimeout(() => { label.textContent = orig; }, 1800);
+              }
+            });
+          }
+        });
+      });
+
+      // WhatsApp form submission
+      grid.querySelectorAll('.agence-wa-form').forEach((form) => {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const tile = form.closest('.agence-tile');
+          if (!tile) return;
+          const agenceName = tile.getAttribute('data-agence-name') || '';
+          const agenceAddress = tile.getAttribute('data-agence-address') || '';
+          const digits = tile.getAttribute('data-agence-digits') || '22892136161';
+
+          const nom = form.nom.value.trim();
+          const contact = form.contact.value.trim();
+          const message = form.message.value.trim();
+
+          const structuredText =
+            `Bonjour Ets Vitro MZ,\n` +
+            `Agence : ${agenceName}\n` +
+            `Adresse : ${agenceAddress}\n` +
+            `---\n` +
+            `Nom : ${nom}\n` +
+            `Téléphone / Email : ${contact}\n` +
+            `Message : ${message}`;
+
+          const url = `https://wa.me/${digits}?text=${encodeURIComponent(structuredText)}`;
+          window.open(url, '_blank', 'noopener,noreferrer');
+        });
+      });
+
+      // Pause auto-rotation on hover or form focus/input
+      grid.addEventListener('mouseenter', () => {
+        isHovered = true;
+        updateStatusUI();
+      });
+      grid.addEventListener('mouseleave', () => {
+        isHovered = false;
+        updateStatusUI();
+      });
+      grid.addEventListener('focusin', (e) => {
+        if (e.target.matches('input, textarea, select')) {
+          isFocused = true;
+          updateStatusUI();
+        }
+      });
+      grid.addEventListener('focusout', () => {
+        setTimeout(() => {
+          const active = document.activeElement;
+          isFocused = !!(active && grid.contains(active) && active.matches('input, textarea, select'));
+          updateStatusUI();
+        }, 50);
+      });
+
+      // Auto-rotate every ~6 seconds
+      if (!prefersReduced) {
+        setInterval(() => {
+          if (!isHovered && !isFocused && !document.hidden && !isAnimating) {
+            const currentTiles = Array.from(grid.querySelectorAll('.agence-tile'));
+            if (currentTiles.length > 1) {
+              activateTile(currentTiles[1]);
+            }
+          }
+        }, 6000);
+      }
+    })();
+  </script>
+</section>
+<!-- Quote CTA Section (Editorial Callout Banner) -->
+<section class="py-16 lg:py-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto relative overflow-hidden" id="devis"><img alt="" aria-hidden="true" class="pointer-events-none select-none absolute right-6 top-1/2 -translate-y-1/2 w-[320px] md:w-[420px] max-w-none opacity-[0.045] mix-blend-multiply z-0 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkJExP1tbIJPfJG2QcgSRt_ID984l1zMAfFF-PtuSOGboLcUWDO5UJSSUcBM3My1ZWA6_3FjdvnnVvVRSUBd4NmIt9xq3q-pBCJfC_xb_aF6FM6yer4E6jk_pxuIbushnfJL8WeulZiasy1YhNqLObadTrNAo-3bd-N8VD8abf1CxXJZCOMKbmGUX_WACrYKWk_Ww37yPBGdWMDIjxB66x6YG_0IRf3BTQD3ZCHuhvRaeFuNZrbZHe9g">
+<div class="bg-white border-2 border-[#002395]/20 p-8 md:p-12 relative overflow-hidden"><div aria-hidden="true" class="pointer-events-none absolute top-0 right-0 grid grid-cols-3 grid-rows-3 w-18 h-18 opacity-90"><div class="w-6 h-6 bg-transparent"></div><div class="w-6 h-6 bg-[#eef1fc]"></div><div class="w-6 h-6 bg-[#002395]"></div><div class="w-6 h-6 bg-transparent"></div><div class="w-6 h-6 bg-[#DC2626]"></div><div class="w-6 h-6 bg-[#4d69c4]"></div><div class="w-6 h-6 bg-transparent"></div><div class="w-6 h-6 bg-transparent"></div><div class="w-6 h-6 bg-[#fecaca]"></div></div><div aria-hidden="true" class="pointer-events-none absolute bottom-0 left-0 grid grid-cols-2 grid-rows-2 opacity-90"><div class="w-6 h-6 bg-[#002395]"></div><div class="w-6 h-6 bg-transparent"></div><div class="w-6 h-6 bg-[#DC2626]"></div><div class="w-6 h-6 bg-[#eef1fc]"></div></div><div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center"><div class="lg:col-span-5 space-y-5"><span class="inline-flex items-center gap-2 px-2.5 py-1 bg-[#DC2626] text-white text-[11px] font-mono font-semibold uppercase tracking-wider"><span class="w-1.5 h-1.5 bg-white"></span>Liaison Directe</span><h3 class="text-3xl md:text-4xl font-headline-display text-[#002395] font-bold tracking-tight">Contactez-nous :</h3><div><a class="inline-flex items-center justify-between gap-3 px-4 py-3 bg-[#eef1fc] border border-[#002395]/25 text-sm font-semibold text-[#002395] hover:bg-[#002395] hover:text-white transition-colors group" href="https://www.facebook.com/profile.php?id=100010616433703" rel="noopener noreferrer" target="_blank"><span class="inline-flex items-center gap-2"><span class="material-symbols-outlined text-lg text-[#DC2626] group-hover:text-white transition-colors">public</span><span>Ou rejoignez-nous sur Facebook</span></span><span class="material-symbols-outlined text-base">arrow_forward</span></a></div></div><div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-px bg-[#e2e8f0] border border-[#e2e8f0]"><a class="flex items-center justify-between p-4 bg-white hover:bg-[#eef1fc] transition-colors group" href="tel:+22892136161"><div><span class="text-[10px] font-mono font-semibold text-[#002395]/70 uppercase tracking-wider block">Téléphone 1</span><span class="text-base font-bold text-[#002395] mt-0.5 block">92 13 61 61</span></div><span class="w-9 h-9 bg-[#DC2626]/10 text-[#DC2626] group-hover:bg-[#DC2626] group-hover:text-white flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-lg">call</span></span></a><a class="flex items-center justify-between p-4 bg-white hover:bg-[#eef1fc] transition-colors group" href="tel:+22890309575"><div><span class="text-[10px] font-mono font-semibold text-[#002395]/70 uppercase tracking-wider block">Téléphone 2</span><span class="text-base font-bold text-[#002395] mt-0.5 block">90 30 95 75</span></div><span class="w-9 h-9 bg-[#DC2626]/10 text-[#DC2626] group-hover:bg-[#DC2626] group-hover:text-white flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-lg">call</span></span></a><a class="flex items-center justify-between p-4 bg-white hover:bg-[#eef1fc] transition-colors group" href="tel:+22890309578"><div><span class="text-[10px] font-mono font-semibold text-[#002395]/70 uppercase tracking-wider block">Téléphone 3</span><span class="text-base font-bold text-[#002395] mt-0.5 block">90 30 95 78</span></div><span class="w-9 h-9 bg-[#DC2626]/10 text-[#DC2626] group-hover:bg-[#DC2626] group-hover:text-white flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-lg">call</span></span></a><a class="flex items-center justify-between p-4 bg-white hover:bg-[#eef1fc] transition-colors group" href="mailto:vitromz@yahoo.fr"><div><span class="text-[10px] font-mono font-semibold text-[#002395]/70 uppercase tracking-wider block">Email</span><span class="text-base font-bold text-[#002395] mt-0.5 block">vitromz@yahoo.fr</span></div><span class="w-9 h-9 bg-[#002395]/10 text-[#002395] group-hover:bg-[#002395] group-hover:text-white flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-lg">mail</span></span></a></div></div></div>
+</section>
+<!-- Footer -->
+<footer class="relative bg-white border-t-2 border-[#002395]/20 overflow-hidden"><style>@keyframes tileWave { 0%, 100% { transform: translateY(0px) scale(1); opacity: 0.1; } 50% { transform: translateY(-8px) scale(1.06); opacity: 0.2; } } .footer-wave-tile { animation: tileWave 5.2s ease-in-out infinite; will-change: transform, opacity; } @media (prefers-reduced-motion: reduce) { .footer-wave-tile { animation: none !important; transform: none !important; } }</style><div aria-hidden="true" class="absolute inset-0 z-0 pointer-events-none overflow-hidden flex items-center justify-center"><div class="grid w-[110%] max-w-none -rotate-1" style="grid-template-columns: repeat(24, minmax(0px, 1fr)); gap: 0px;"><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 0.0s;"></div><div class="aspect-square bg-[#4d69c4] footer-wave-tile" style="animation-delay: 0.15s;"></div><div class="aspect-square bg-[#eef1fc] footer-wave-tile" style="animation-delay: 0.3s;"></div><div class="aspect-square bg-[#DC2626] footer-wave-tile" style="animation-delay: 0.45s;"></div><div class="aspect-square bg-[#fecaca] footer-wave-tile" style="animation-delay: 0.6s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 0.75s;"></div><div class="aspect-square bg-[#cfd8f7] footer-wave-tile" style="animation-delay: 0.9s;"></div><div class="aspect-square bg-[#fef2f2] footer-wave-tile" style="animation-delay: 1.05s;"></div><div class="aspect-square bg-[#D90429] footer-wave-tile" style="animation-delay: 1.2s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 1.35s;"></div><div class="aspect-square bg-[#eef1fc] footer-wave-tile" style="animation-delay: 1.5s;"></div><div class="aspect-square bg-[#4d69c4] footer-wave-tile" style="animation-delay: 1.65s;"></div><div class="aspect-square bg-[#DC2626] footer-wave-tile" style="animation-delay: 1.8s;"></div><div class="aspect-square bg-[#fecaca] footer-wave-tile" style="animation-delay: 1.95s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 2.1s;"></div><div class="aspect-square bg-[#cfd8f7] footer-wave-tile" style="animation-delay: 2.25s;"></div><div class="aspect-square bg-[#D90429] footer-wave-tile" style="animation-delay: 2.4s;"></div><div class="aspect-square bg-[#eef1fc] footer-wave-tile" style="animation-delay: 2.55s;"></div><div class="aspect-square bg-[#4d69c4] footer-wave-tile" style="animation-delay: 2.7s;"></div><div class="aspect-square bg-[#fef2f2] footer-wave-tile" style="animation-delay: 2.85s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 3.0s;"></div><div class="aspect-square bg-[#DC2626] footer-wave-tile" style="animation-delay: 3.15s;"></div><div class="aspect-square bg-[#fecaca] footer-wave-tile" style="animation-delay: 3.3s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 3.45s;"></div><div class="aspect-square bg-[#eef1fc] footer-wave-tile" style="animation-delay: 0.2s;"></div><div class="aspect-square bg-[#DC2626] footer-wave-tile" style="animation-delay: 0.35s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 0.5s;"></div><div class="aspect-square bg-[#cfd8f7] footer-wave-tile" style="animation-delay: 0.65s;"></div><div class="aspect-square bg-[#4d69c4] footer-wave-tile" style="animation-delay: 0.8s;"></div><div class="aspect-square bg-[#fef2f2] footer-wave-tile" style="animation-delay: 0.95s;"></div><div class="aspect-square bg-[#D90429] footer-wave-tile" style="animation-delay: 1.1s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 1.25s;"></div><div class="aspect-square bg-[#fecaca] footer-wave-tile" style="animation-delay: 1.4s;"></div><div class="aspect-square bg-[#eef1fc] footer-wave-tile" style="animation-delay: 1.55s;"></div><div class="aspect-square bg-[#DC2626] footer-wave-tile" style="animation-delay: 1.7s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 1.85s;"></div><div class="aspect-square bg-[#4d69c4] footer-wave-tile" style="animation-delay: 2.0s;"></div><div class="aspect-square bg-[#cfd8f7] footer-wave-tile" style="animation-delay: 2.15s;"></div><div class="aspect-square bg-[#D90429] footer-wave-tile" style="animation-delay: 2.3s;"></div><div class="aspect-square bg-[#fef2f2] footer-wave-tile" style="animation-delay: 2.45s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 2.6s;"></div><div class="aspect-square bg-[#fecaca] footer-wave-tile" style="animation-delay: 2.75s;"></div><div class="aspect-square bg-[#eef1fc] footer-wave-tile" style="animation-delay: 2.9s;"></div><div class="aspect-square bg-[#DC2626] footer-wave-tile" style="animation-delay: 3.05s;"></div><div class="aspect-square bg-[#4d69c4] footer-wave-tile" style="animation-delay: 3.2s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 3.35s;"></div><div class="aspect-square bg-[#cfd8f7] footer-wave-tile" style="animation-delay: 3.5s;"></div><div class="aspect-square bg-[#D90429] footer-wave-tile" style="animation-delay: 3.65s;"></div><div class="aspect-square bg-[#4d69c4] footer-wave-tile" style="animation-delay: 0.4s;"></div><div class="aspect-square bg-[#fecaca] footer-wave-tile" style="animation-delay: 0.55s;"></div><div class="aspect-square bg-[#D90429] footer-wave-tile" style="animation-delay: 0.7s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 0.85s;"></div><div class="aspect-square bg-[#eef1fc] footer-wave-tile" style="animation-delay: 1.0s;"></div><div class="aspect-square bg-[#DC2626] footer-wave-tile" style="animation-delay: 1.15s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 1.3s;"></div><div class="aspect-square bg-[#cfd8f7] footer-wave-tile" style="animation-delay: 1.45s;"></div><div class="aspect-square bg-[#fef2f2] footer-wave-tile" style="animation-delay: 1.6s;"></div><div class="aspect-square bg-[#4d69c4] footer-wave-tile" style="animation-delay: 1.75s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 1.9s;"></div><div class="aspect-square bg-[#fecaca] footer-wave-tile" style="animation-delay: 2.05s;"></div><div class="aspect-square bg-[#D90429] footer-wave-tile" style="animation-delay: 2.2s;"></div><div class="aspect-square bg-[#eef1fc] footer-wave-tile" style="animation-delay: 2.35s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 2.5s;"></div><div class="aspect-square bg-[#4d69c4] footer-wave-tile" style="animation-delay: 2.65s;"></div><div class="aspect-square bg-[#DC2626] footer-wave-tile" style="animation-delay: 2.8s;"></div><div class="aspect-square bg-[#cfd8f7] footer-wave-tile" style="animation-delay: 2.95s;"></div><div class="aspect-square bg-[#fef2f2] footer-wave-tile" style="animation-delay: 3.1s;"></div><div class="aspect-square bg-[#002395] footer-wave-tile" style="animation-delay: 3.25s;"></div><div class="aspect-square bg-[#fecaca] footer-wave-tile" style="animation-delay: 3.4s;"></div><div class="aspect-square bg-[#D90429] footer-wave-tile" style="animation-delay: 3.55s;"></div><div class="aspect-square bg-[#eef1fc] footer-wave-tile" style="animation-delay: 3.7s;"></div><div class="aspect-square bg-[#4d69c4] footer-wave-tile" style="animation-delay: 3.85s;"></div></div></div><div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-10 relative z-10"><div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 pb-10 border-b border-[#002395]/15 items-start"><div class="lg:col-span-5 space-y-4"><div class="flex items-center gap-4"><img alt="Ets Vitro MZ Logo" class="h-12 md:h-14 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNZWGdbjvARJy3nIJPTDU8Du7U2YXuq2n5st4RNkfxpmDRHwji30MoQZy4ruEQwa4-JEHUrC6-bT13kq-JDRYasNwtlliDQ-T7fdPsO4UjUSiYF8IFPXwKyCkHF2kh0k2V9uF6tA5lEB7daCoUPknuvD9cQ-K_q4H2TWGQMeobdXe4Zdl_GzMfkNz28wQldxITa0Ih3O8OIIfLIEIRAgRv6rjR1EigiW35wkUdROqDDJMI8Aitei-2wA"><div class="flex items-center gap-1.5"><span class="w-8 h-1 bg-[#002395]"></span><span class="w-3 h-1 bg-[#E30613]"></span></div></div><p class="text-sm text-[#0f172a]/80 leading-relaxed max-w-md">L'Excellence du Verre et du Design au Togo. Miroiterie de précision, vitrerie de sécurité et menuiserie aluminium.</p></div><div class="lg:col-span-4 space-y-3"><span class="text-[11px] font-mono font-semibold text-[#002395]/70 uppercase tracking-wider block">Écosystème &amp; Légal</span><nav aria-label="Liens légaux et écosystème" class="grid grid-cols-2 gap-x-6 gap-y-2.5 text-sm font-medium text-[#0f172a]/80"><a class="inline-flex items-center gap-2 hover:text-[#DC2626] transition-colors group" href="mentions-legales.html"><span class="w-1.5 h-1.5 bg-[#002395]/30 group-hover:bg-[#DC2626] transition-colors"></span><span>Mentions Légales</span></a><a class="inline-flex items-center gap-2 hover:text-[#DC2626] transition-colors group" href="confidentialite.html"><span class="w-1.5 h-1.5 bg-[#002395]/30 group-hover:bg-[#DC2626] transition-colors"></span><span>Confidentialité</span></a><a class="inline-flex items-center gap-2 hover:text-[#DC2626] transition-colors group" href="partenaires.html"><span class="w-1.5 h-1.5 bg-[#002395]/30 group-hover:bg-[#DC2626] transition-colors"></span><span>Partenaires</span></a><a class="inline-flex items-center gap-2 hover:text-[#DC2626] transition-colors group" href="recrutement.html"><span class="w-1.5 h-1.5 bg-[#002395]/30 group-hover:bg-[#DC2626] transition-colors"></span><span>Recrutement</span></a></nav></div></div><div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#0f172a]/70"><span>© 1997 - 2026 VITRO MZ SARL U. Architecture &amp; Construction.</span><span class="font-mono text-[11px] text-[#002395]/70 uppercase tracking-wider">Miroiterie • Vitrerie • Aluminium</span></div></div><style id="footer-wave-override">@keyframes tileWave { 0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.12; } 50% { transform: translate(14px, -24px) scale(1.22); opacity: 0.35; } } .footer-wave-tile { animation: tileWave 2.2s ease-in-out infinite; will-change: transform, opacity; } @media (prefers-reduced-motion: reduce) { .footer-wave-tile { animation: none !important; transform: none !important; } }</style></footer>
+<!-- Minimal WhatsApp FAB -->
+<a aria-label="WhatsApp" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-3.5 rounded-full shadow-lg hover:scale-105 transition-transform flex items-center justify-center" href="https://wa.me/22892136161">
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+</svg>
+</a>
+<script>
+  (function () {
+    const el = document.getElementById('live-clock');
+    if (!el) return;
+    function updateClock() {
+      const now = new Date();
+      const hh = String(now.getHours()).padStart(2, '0');
+      const mm = String(now.getMinutes()).padStart(2, '0');
+      const ss = String(now.getSeconds()).padStart(2, '0');
+      el.textContent = `Ouvert · ${hh}:${mm}:${ss}`;
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+  })();
+</script>
+<script>
+  (function () {
+    const grid = document.getElementById('hero-mosaic-grid');
+    if (!grid) return;
+
+    function buildMosaic() {
+      const rect = grid.getBoundingClientRect();
+      const cols = Math.ceil(rect.width / 46) + 1;
+      const rows = Math.ceil(rect.height / 46) + 1;
+      const total = cols * rows;
+
+      const animClasses = ['taquin-right', 'taquin-down', 'taquin-left', 'taquin-up'];
+      const warmClasses = ['', 'mosaic-tile--warm-a', 'mosaic-tile--warm-b'];
+      const fragment = document.createDocumentFragment();
+
+      for (let i = 0; i < total; i++) {
+        const tile = document.createElement('div');
+        const r = Math.floor(i / cols);
+        const c = i % cols;
+        const warm = warmClasses[(r * 3 + c * 7) % warmClasses.length];
+        tile.className = warm ? `mosaic-tile ${warm}` : 'mosaic-tile';
+
+        // Localized clusters of 2 to 5 tiles in cascading taquin sequences
+        const clusterSeed = (r * 13 + c * 17) % 47;
+        if (clusterSeed === 3 || clusterSeed === 4) {
+          tile.classList.add(animClasses[0]);
+          tile.style.animationDelay = `${(clusterSeed % 3) * 0.65}s`;
+        } else if (clusterSeed === 15 || clusterSeed === 16 || clusterSeed === 17) {
+          tile.classList.add(animClasses[1]);
+          tile.style.animationDelay = `${((clusterSeed - 15) * 0.7) + 1.2}s`;
+        } else if (clusterSeed === 28 || clusterSeed === 29) {
+          tile.classList.add(animClasses[2]);
+          tile.style.animationDelay = `${((clusterSeed - 28) * 0.6) + 2.4}s`;
+        } else if (clusterSeed === 39 || clusterSeed === 40 || clusterSeed === 41) {
+          tile.classList.add(animClasses[3]);
+          tile.style.animationDelay = `${((clusterSeed - 39) * 0.75) + 0.8}s`;
+        }
+
+        fragment.appendChild(tile);
+      }
+
+      grid.innerHTML = '';
+      grid.appendChild(fragment);
+    }
+
+    buildMosaic();
+    let resizeTimer;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(buildMosaic, 200);
+    });
+  })();
+</script>
+
+
+
+
+<script id="mz-nav-script">
+  (function () {
+    const btn = document.getElementById('mz-mobile-toggle');
+    const menu = document.getElementById('mz-mobile-menu');
+    if (!btn || !menu) return;
+    btn.addEventListener('click', function () {
+      const open = menu.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!open));
+    });
+    menu.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        menu.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  })();
+</script>
+</body></html>
